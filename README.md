@@ -1,4 +1,4 @@
-# CampusFlow — starter project
+# CampusFlow 2.0
 
 A React + TypeScript campus events website with Supabase Auth, PostgreSQL, Row Level Security, event publishing, attendance submissions, and manager/admin foundations.
 
